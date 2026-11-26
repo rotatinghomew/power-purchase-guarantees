@@ -17,6 +17,16 @@ python3 -m http.server --bind 127.0.0.1 --directory data 8411
 python3 peer.py --port 8412
 ```
 
+## 履约保障服务
+
+`guarantee_service/` 实现接单准入、保函续期/换号、现金退还、索赔与付款对账、
+部分解除签准以及三个角色各自的查询。业务规则与用法见
+[服务说明](docs/service.md)。
+
+```sh
+python3 -m guarantee_service.cli --db svc.db --at 2027-02-02T14:00:00+08:00 capacity
+```
+
 ## 资料校验
 
 ```sh

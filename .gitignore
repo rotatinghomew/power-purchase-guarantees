@@ -10,3 +10,8 @@ coverage/
 __pycache__/
 *.py[cod]
 .DS_Store
+
+# 服务运行产物
+guarantee.sqlite3
+svc.db
+*.sqlite3
