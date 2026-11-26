@@ -1,0 +1,11 @@
+[
+  {
+    "id": "RE-89",
+    "guarantee": "G-64",
+    "amount": 120000,
+    "received": "2027-02-03T09:10:00+08:00",
+    "requested_for": [
+      "K31"
+    ]
+  }
+]

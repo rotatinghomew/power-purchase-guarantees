@@ -1,0 +1,27 @@
+[
+  {
+    "id": "K31",
+    "buyer": "荣洲玻璃",
+    "beneficiary": "天泽售电",
+    "required": 90000,
+    "risk_until": "2027-02-02T12:00:00+08:00",
+    "state": "short_delivery",
+    "exposure_due": 73000
+  },
+  {
+    "id": "K32",
+    "buyer": "荣洲玻璃",
+    "beneficiary": "天泽售电",
+    "required": 85000,
+    "risk_until": "2027-02-02T12:00:00+08:00",
+    "state": "confirmed"
+  },
+  {
+    "id": "K33",
+    "buyer": "荣洲玻璃",
+    "beneficiary": "天泽售电",
+    "required": 85000,
+    "risk_until": "2027-02-09T12:00:00+08:00",
+    "state": "proposed"
+  }
+]

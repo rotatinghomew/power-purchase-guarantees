@@ -1,0 +1,41 @@
+[
+  {
+    "path": "/claims/NC-12",
+    "expect": {
+      "guarantee": "G-64",
+      "contract": "K31",
+      "amount": 73000
+    },
+    "responses": [
+      {
+        "status": "pending",
+        "claim_id": "B-811"
+      },
+      {
+        "status": "paid",
+        "claim_id": "B-811",
+        "ref": "BANK-472",
+        "amount": 73000,
+        "settled": "2027-02-03T15:00:00+08:00"
+      }
+    ],
+    "drop_first_reply": true
+  },
+  {
+    "path": "/endorsements/G-65",
+    "expect": {
+      "guarantee": "G-65",
+      "replaces": "G-64"
+    },
+    "responses": [
+      {
+        "status": "pending"
+      },
+      {
+        "status": "effective",
+        "effective_at": "2027-02-03T10:00:00+08:00"
+      }
+    ],
+    "drop_first_reply": false
+  }
+]
